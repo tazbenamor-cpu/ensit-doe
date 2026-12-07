@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- No request can leave the page: every source is restricted to files of this folder; connections are forbidden. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'; media-src 'self'">
+<title>ENSIT · Full Factorial DOE Lab</title>
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<link rel="stylesheet" href="src/css/app.css">
+<link rel="stylesheet" href="src/css/shell.css">
+<link rel="stylesheet" href="src/css/casestudy.css">
+<link rel="stylesheet" href="src/css/doe.css">
+<link rel="stylesheet" href="src/css/media.css">
+<link rel="stylesheet" href="src/css/platform.css">
+<link rel="stylesheet" href="src/css/identity.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<noscript><p style="padding:1rem">This application needs JavaScript. It runs entirely on your computer and sends nothing over the network.</p></noscript>
+<div id="app"></div>
+<script src="vendor/katex/katex.min.js"></script>
+<script src="src/i18n/i18n.js"></script>
+<script src="src/core/format.js"></script>
+<script src="src/core/dist.js"></script>
+<script src="src/core/matrix.js"></script>
+<script src="src/core/units.js"></script>
+<script src="src/core/analysis.js"></script>
+<script src="src/core/linalg.js"></script>
+<script src="src/core/mixed.js"></script>
+<script src="src/core/rsm.js"></script>
+<script src="src/core/media-calc.js"></script>
+<script src="src/core/prng.js"></script>
+<script src="src/core/blocking.js"></script>
+<script src="src/core/curvature.js"></script>
+<script src="src/core/generator.js"></script>
+<script src="src/core/qr.js"></script>
+<script src="src/data/datasets/registry.js"></script>
+<script src="src/data/datasets/ds-pub-01.js"></script>
+<script src="src/data/datasets/ds-pub-02.js"></script>
+<script src="src/data/datasets/ds-pub-03.js"></script>
+<script src="src/data/datasets/ds-sim-01.js"></script>
+<script src="src/data/datasets/ds-sim-02.js"></script>
+<script src="src/data/datasets/ds-sim-03.js"></script>
+<script src="src/data/datasets/ds-sim-04.js"></script>
+<script src="src/data/datasets/ds-sim-05.js"></script>
+<script src="src/data/datasets/ds-sim-06.js"></script>
+<script src="src/data/datasets/ds-sim-07.js"></script>
+<script src="src/data/validation-data.js"></script>
+<script src="src/data/doe-sim.js"></script>
+<script src="src/data/doe-confirm.js"></script>
+<script src="src/ui/dom.js"></script>
+<script src="src/ui/charts.js"></script>
+<script src="src/ui/pages-demo.js"></script>
+<script src="src/ui/pages-charts.js"></script>
+<script src="src/data/curriculum.js"></script>
+<script src="src/data/videos.js"></script>
+<script src="src/data/video-capsules.js"></script>
+<script src="src/data/video-cues.js"></script>
+<script src="src/data/video-cues-i18n.js"></script>
+<script src="src/data/glossary.js"></script>
+<script src="src/data/sources.js"></script>
+<script src="src/data/case-study.js"></script>
+<script src="src/services/videoSlot.js"></script>
+<script src="src/services/store.js"></script>
+<script src="src/services/progress.js"></script>
+<script src="src/content/enrich-a.js"></script>
+<script src="src/content/enrich-b.js"></script>
+<script src="src/content/enrich-c.js"></script>
+<script src="src/content/kit.js"></script>
+<script src="src/content/m1.js"></script>
+<script src="src/content/m2.js"></script>
+<script src="src/content/m3.js"></script>
+<script src="src/content/m4.js"></script>
+<script src="src/content/m5.js"></script>
+<script src="src/content/m6.js"></script>
+<script src="src/content/m7.js"></script>
+<script src="src/content/final-assessment.js"></script>
+<script src="src/content/doe-items.js"></script>
+<script src="src/ui/router.js"></script>
+<script src="src/ui/markup.js"></script>
+<script src="src/ui/a11y.js"></script>
+<script src="src/ui/components/common.js"></script>
+<script src="src/ui/art.js"></script>
+<script src="src/ui/identity.js"></script>
+<script src="src/ui/components/video-slot.js"></script>
+<script src="src/ui/components/lesson-renderer.js"></script>
+<script src="src/ui/pages-home.js"></script>
+<script src="src/ui/pages-videos.js"></script>
+<script src="src/ui/pages-modules.js"></script>
+<script src="src/ui/qr-view.js"></script>
+<script src="src/ui/pages-cards.js"></script>
+<script src="src/ui/pages-module.js"></script>
+<script src="src/ui/pages-lesson.js"></script>
+<script src="src/ui/pages-glossary.js"></script>
+<script src="src/ui/pages-settings.js"></script>
+<script src="src/ui/pages-about.js"></script>
+<script src="src/ui/charts-surface.js"></script>
+<script src="src/ui/charts-doe.js"></script>
+<script src="src/ui/pages-casestudy.js"></script>
+<script src="src/ui/pages-doe-teach.js"></script>
+<script src="src/ui/pages-doe.js"></script>
+<script src="src/ui/media.js"></script>
+<script src="src/ui/media2.js"></script>
+<script src="src/ui/media3.js"></script>
+<script src="src/i18n/fr-ui.js"></script>
+<script src="src/i18n/de-ui.js"></script>
+<script src="src/i18n/rules.js"></script>
+<script src="src/ui/app.js"></script>
+</body>
+</html>
